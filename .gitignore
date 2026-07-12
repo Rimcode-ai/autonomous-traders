@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+private-rima/
+memory/
+frontend/node_modules/
